@@ -1,6 +1,6 @@
 ## Moustafa Hamwi · founder of ScoutHub Lab
 
-I am a scout leader and software developer from Beirut, Lebanon. In 2021 I built a small tool for one scout troop that was buried in paperwork: Smart Scout Manager. The same problem was everywhere, so it grew into **[ScoutHub Lab](https://scouthub.dev/en/)**, a digital innovation lab in Beirut that builds Arabic-first tools for scouts, NGOs, education and digital safety.
+I am a scout leader and software developer from Beirut, Lebanon. In 2012 I built a small tool for one scout troop that was buried in paperwork, and the work started from there. In 2021 we launched our first official scouting programme: Smart Scout Manager. The same problem was everywhere, so it grew into **[ScoutHub Lab](https://scouthub.dev/en/)**, a digital innovation lab in Beirut that builds Arabic-first tools for scouts, NGOs, education and digital safety.
 
 Today: 20 shipped projects, used by more than 17,000 people in more than 12 countries.
 
@@ -35,7 +35,7 @@ We also design and build websites for NGOs in Lebanon and Türkiye. All projects
 
 ## مصطفى الحموي · مؤسس ScoutHub Lab
 
-قائد كشفي ومطوّر برمجيات من بيروت، لبنان. في 2021 بنيت أداة صغيرة لفوج كشفي يغرق في الورق: «المدير الكشفي الذكي». ثم وجدت المشكلة نفسها في كل جمعية ومؤسسة، فصارت الأداة **[ScoutHub Lab](https://scouthub.dev/)**: مختبر ابتكار رقمي في بيروت يبني أدوات عربية أولاً للكشافة والجمعيات والتعليم والأمان الرقمي.
+قائد كشفي ومطوّر برمجيات من بيروت، لبنان. في 2012 بنيت أداة صغيرة لفوج كشفي يغرق في الورق، ومنها بدأ التطوير. وفي 2021 أطلقنا أول برنامج كشفي رسمي: «المدير الكشفي الذكي». ثم وجدت المشكلة نفسها في كل جمعية ومؤسسة، فصار العمل **[ScoutHub Lab](https://scouthub.dev/)**: مختبر ابتكار رقمي في بيروت يبني أدوات عربية أولاً للكشافة والجمعيات والتعليم والأمان الرقمي.
 
 اليوم: 20 مشروعاً منشوراً، استخدمها أكثر من 17,000 شخص في أكثر من 12 دولة.
 
